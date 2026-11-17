@@ -96,7 +96,8 @@ return {
           },
           auto_close = true
         })
-      end
+      end,
+      desc = "Open explorer (fullscreen)"
     },
 
     -- Fuzzy finder

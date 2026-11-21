@@ -1,10 +1,3 @@
-vim.o.guifont = "Mononoki Nerd Font Mono:h16"
-vim.g.neovide_theme = "auto"
-vim.g.neovide_cursor_animation_length = 0.1
-vim.g.neovide_scroll_animation_length = 0.2
-vim.g.neovide_floating_corner_radius = 0.5
-vim.g.neovide_cursor_animate_command_line = false
-
 vim.o.number = true
 vim.o.relativenumber = true
 
@@ -73,3 +66,5 @@ vim.o.softtabstop = 2
 vim.o.shiftwidth = 4
 
 vim.opt.foldlevelstart = 99
+
+require("neovide")

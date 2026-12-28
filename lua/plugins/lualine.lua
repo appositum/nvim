@@ -61,7 +61,7 @@ return {
           {
             "filename",
             symbols = {
-              modified = "● ",
+              modified = "●",
               readonly = "󰌾",
             },
             fmt = function(filename)

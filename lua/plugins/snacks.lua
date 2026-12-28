@@ -105,7 +105,6 @@ return {
       "<leader><leader>",
       function()
         Snacks.picker.buffers({
-          focus = "list", -- open in normal mode
           win = {
             input = {
               keys = {
@@ -128,7 +127,6 @@ return {
       "<leader>fd",
       function()
         Snacks.picker.diagnostics({
-          focus = "list",
         })
       end,
       desc = "[f]uzzy [d]iagnostics",
@@ -165,7 +163,6 @@ return {
       "<leader>fr",
       function()
         Snacks.picker.recent({
-          focus = "list",
         })
       end,
       desc = "[f]uzzy [r]ecent files",
@@ -188,7 +185,6 @@ return {
       "<leader>fw",
       function()
         Snacks.picker.grep_word({
-          focus = "list",
         })
       end,
       desc = "[f]uzzy current [w]ord",
@@ -214,7 +210,6 @@ return {
       "gli",
       function()
         Snacks.picker.lsp_implementations({
-          focus = "list",
         })
       end,
       desc = "[g]oto [i]mplementation",
@@ -230,7 +225,6 @@ return {
       "glr",
       function()
         Snacks.picker.lsp_references({
-          focus = "list",
         })
       end,
       desc = "[g]oto [r]eferences",
@@ -239,7 +233,6 @@ return {
       "glt",
       function()
         Snacks.picker.lsp_type_definitions({
-          focus = "list",
         })
       end,
       desc = "[g]oto [t]ype definition",
